@@ -1,0 +1,21 @@
+{
+  "unit": "rupees per quintal",
+  "note": "Sample data for the demo. These are NOT real market prices.",
+  "varieties": {
+    "teja": {
+      "nameTe": "తేజ",
+      "nameEn": "Teja",
+      "weekly": [12600, 12800, 12900, 13000, 13100, 13300, 13400, 13800]
+    },
+    "334": {
+      "nameTe": "334",
+      "nameEn": "334",
+      "weekly": [12800, 12700, 12600, 12500, 12400, 12300, 12000, 11900]
+    },
+    "byadgi": {
+      "nameTe": "బ్యాడిగి",
+      "nameEn": "Byadgi",
+      "weekly": [16000, 16100, 16200, 16300, 16400, 16500, 16600, 16500]
+    }
+  }
+}
